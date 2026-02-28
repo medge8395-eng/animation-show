@@ -1,0 +1,30 @@
+<html>
+<head>
+<script src="jquery.js"></script>
+<script>
+$(document).ready(function(){
+$("#btn").click(function(){
+$("#box").animate({left:'500px'},2000);
+});
+$("#btn1").click(function(){
+$("#box").stop({left:'300px'},2000);
+});
+$("#btn2").click(function(){
+$("#box").stop(true);
+alert("Animation stopped!");
+});
+});
+</script>
+</head>
+<body>
+<button id="btn"> start</button><br><br>
+<button id="btn1"> jump tp end</button><br><br>
+<button id="btn2"> stop</button><br><br>
+<div id="box" style="background-color:aqua;
+height:100px;
+width:100px;
+border:12px outset purple;
+position:absolute;">
+</div>
+</body>
+</html>
